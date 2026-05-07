@@ -30,6 +30,27 @@ const testimonials = [
     text: 'The UI/UX expertise they have is top-tier. My website looks like an international high-budget project. Truly impressed with their SEO ranking plan as well.',
     rating: 5,
     industry: 'Logistics'
+  },
+  {
+    name: 'Rahul Verma',
+    role: 'CEO, Verma Logistics',
+    text: 'Efficient, smart, and futuristic. Aning Tech automated our manual data entry processes, saving us hundreds of hours every month. Highly recommended.',
+    rating: 5,
+    industry: 'Supply Chain'
+  },
+  {
+    name: 'Priyanka Singh',
+    role: 'Owner, Singh Travels',
+    text: 'Their SEO ranking plan actually works! We ranked on the first page of Google within 2 months. My travel bookings have doubled since then.',
+    rating: 5,
+    industry: 'Travel'
+  },
+  {
+    name: 'Amit Sharma',
+    role: 'Founder, Tech Gears India',
+    text: 'High-end coding and premium design. They created a custom admin dashboard for my inventory that is both beautiful and functional.',
+    rating: 5,
+    industry: 'E-commerce'
   }
 ];
 

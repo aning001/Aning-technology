@@ -4,6 +4,8 @@ import { Menu, X, Phone, Mail } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { cn } from '../lib/utils';
 
+import Logo from './Logo';
+
 const navLinks = [
   { name: 'Home', path: '/' },
   { name: 'About', path: '/about' },
@@ -32,10 +34,8 @@ export default function Navbar() {
       scrolled ? "bg-bg-dark/80 backdrop-blur-md border-b border-glass-border py-3" : "bg-transparent"
     )}>
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <NavLink to="/" className="flex items-center gap-2">
-          <div className="w-12 h-12 relative">
-             <img src="/input_file_1.png" alt="Aning Technology Logo" className="w-full h-full object-contain" />
-          </div>
+        <NavLink to="/" className="flex items-center gap-3 group">
+          <Logo className="w-12 h-12 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6" />
           <div className="flex flex-col leading-none">
             <span className="text-xl font-bold tracking-tighter text-white font-display">
               ANING <span className="text-orange-500">TECHNOLOGY</span>

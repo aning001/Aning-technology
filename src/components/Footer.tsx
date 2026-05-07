@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { NavLink } from 'react-router-dom';
 import { Phone, Mail, MapPin, Instagram, Facebook, Twitter, Linkedin, ArrowRight } from 'lucide-react';
+import Logo from './Logo';
 
 const footerLinks = [
   {
@@ -41,10 +42,8 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16 relative z-10">
         {/* Brand Column */}
         <div className="space-y-8 lg:col-span-2">
-          <NavLink to="/" className="flex items-center gap-3">
-            <div className="w-12 h-12 relative">
-               <img src="/input_file_1.png" alt="Aning Technology Logo" className="w-full h-full object-contain" />
-            </div>
+          <NavLink to="/" className="flex items-center gap-3 group">
+          <Logo className="w-12 h-12 transition-transform duration-500 group-hover:scale-110" />
             <div className="flex flex-col leading-none">
               <span className="text-xl font-bold tracking-tighter text-white font-display">ANING TECHNOLOGY</span>
               <span className="text-[10px] text-orange-400 font-medium tracking-[0.2em] uppercase">Digital Solutions Agency</span>

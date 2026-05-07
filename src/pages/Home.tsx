@@ -3,6 +3,7 @@ import { Rocket, Code, Search, Palette, BarChart, Database, ArrowRight, Star, Ch
 import HeroScene from '../components/HeroScene';
 import AnimatedSection from '../components/AnimatedSection';
 import { NavLink } from 'react-router-dom';
+import FAQ from '../components/FAQ';
 
 const stats = [
   { label: 'Completed Projects', value: '80+' },
@@ -47,6 +48,29 @@ const portfolioItems = [
   { name: 'Krishna Car Rental', category: 'Automotive', img: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=800' },
   { name: 'Goa Prime Wheels', category: 'Rental Services', img: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&q=80&w=800' },
   { name: 'Go Goa Car Booking', category: 'Travel', img: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=800' },
+];
+
+const testimonials = [
+  {
+    name: 'Ashish Kumar',
+    role: 'CEO, OK India',
+    text: 'Aning Technology transformed our digital presence. The news portal they built is blazing fast and handles thousands of daily visitors with ease.',
+  },
+  {
+    name: 'Krishna Jha',
+    role: 'Owner, Krishna Car Rental',
+    text: 'The booking system they created for my rental business is incredible. Inquiries have increased by 40% since the new launch.',
+  },
+  {
+    name: 'Sameer Goa',
+    role: 'Managing Director, Go Goa Car Booking',
+    text: 'Best web development agency in India! They understood my custom requirements for a travel booking platform and delivered on time.',
+  },
+  {
+    name: 'Neha Sharma',
+    role: 'Founder, Prime Wheels',
+    text: 'The UI/UX expertise they have is top-tier. My website looks like an international high-budget project.',
+  }
 ];
 
 export default function Home() {
@@ -235,25 +259,27 @@ export default function Home() {
         </div>
       </AnimatedSection>
 
+      <FAQ />
+
       {/* Testimonials Marquee */}
       <section className="py-24 px-6 overflow-hidden bg-white/1">
          <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold font-display mb-4">Client Love</h2>
           </div>
           <div className="flex gap-8 animate-marquee whitespace-nowrap py-4">
-            {[1, 2, 3, 4, 1, 2, 3, 4].map((i, idx) => (
+            {[...testimonials, ...testimonials].map((t, idx) => (
               <div key={idx} className="glass-card min-w-[350px] inline-block whitespace-normal border-white/5">
                 <div className="flex gap-1 text-orange-500 mb-4">
                   {[...Array(5)].map((_, i) => <Star key={i} size={14} fill="currentColor" />)}
                 </div>
                 <p className="text-slate-400 text-sm italic mb-6 leading-relaxed">
-                  "Aning Technology delivered our project exactly as envisioned. Highly recommended for any Indian business looking for premium quality!"
+                  "{t.text.length > 100 ? t.text.substring(0, 100) + '...' : t.text}"
                 </p>
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 rounded-full bg-linear-to-tr from-orange-500/20 to-blue-500/20" />
                   <div>
-                    <p className="font-bold text-white text-sm">Client Name {i}</p>
-                    <p className="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Business Leader</p>
+                    <p className="font-bold text-white text-sm">{t.name}</p>
+                    <p className="text-[10px] text-slate-500 uppercase tracking-widest font-bold">{t.role}</p>
                   </div>
                 </div>
               </div>

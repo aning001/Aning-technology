@@ -2,6 +2,7 @@ import { NavLink } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Code, Search, Palette, Rocket, BarChart, Database, Terminal, Shield, Cpu, ArrowRight } from 'lucide-react';
 import AnimatedSection from '../components/AnimatedSection';
+import FAQ from '../components/FAQ';
 
 const serviceList = [
   {
@@ -104,6 +105,8 @@ export default function Services() {
           </div>
         </AnimatedSection>
       </div>
+
+      <FAQ />
     </div>
   );
 }
